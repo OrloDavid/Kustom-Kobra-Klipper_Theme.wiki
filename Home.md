@@ -1,4 +1,4 @@
-# Welcome to the Vibrant 80's Universal Klipper Theme
+# Welcome to the Kustom-Kobra Klipper Theme
 
 In search of a theme that combines both elegance and playful bursts of color, I embarked on creating the Vibrant 80's Universal Klipper Theme. My goal was to craft a design that not only resonates with the high-definition clarity of modern OLED displays but also maintains its charm on smaller, lower-resolution screens such as those on 7" printers. As someone born in 1980, I have a particular fondness for the iconic pink and blue hues that define the vibrant aesthetics of the decade. This theme is a homage to that era, bringing a touch of nostalgia to the cutting-edge world of 3D printing.
 
