@@ -6,6 +6,6 @@ The journey began with a desire for a cleaner, more refined user interface that 
 
 As the theme evolved, it became more than just a personal project. Realizing the potential hurdles many might face when dealing with CSS and interface customization, I decided to refine and package the theme. My aim is to offer the community a ready-to-use solution that embodies both the simplicity and vibrancy of the 80's, without the need for in-depth coding knowledge.
 
-This Wiki serves as your guide to the Vibrant 80's Universal Klipper Theme, from installation to customization. Whether you're here to download the theme, explore its features, or perhaps tweak it further to your liking, you'll find all the necessary resources and documentation.
+This Wiki serves as your guide to the Kustom-Kobra Klipper Theme, from installation to customization. Whether you're here to download the theme, explore its features, or perhaps tweak it further to your liking, you'll find all the necessary resources and documentation.
 
 Enjoy the blend of nostalgia and modernity, and may your 3D printing journey be as colorful and dynamic as the 80's!
