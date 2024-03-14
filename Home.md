@@ -9,3 +9,12 @@ As the theme evolved, it became more than just a personal project. Realizing the
 This Wiki serves as your guide to the Kustom-Kobra Klipper Theme, from installation to customization. Whether you're here to download the theme, explore its features, or perhaps tweak it further to your liking, you'll find all the necessary resources and documentation.
 
 Enjoy the blend of nostalgia and modernity, and may your 3D printing journey be as colorful and dynamic as the 80's!
+
+
+![Klipper Kobra Theme Preview 1](https://github.com/OrloDavid/Kustom-Kobra-Klipper/blob/main/.theme/Preview/Klipper_Kobra_Theme_00.png?raw=true)
+
+![Klipper Kobra Theme Preview 2](https://github.com/OrloDavid/Kustom-Kobra-Klipper/blob/main/.theme/Preview/Klipper_Kobra_Theme_01.png?raw=true)
+
+![Klipper Kobra Theme Preview 3](https://github.com/OrloDavid/Kustom-Kobra-Klipper/blob/main/.theme/Preview/Klipper_Kobra_Theme_02.png?raw=true)
+
+![Klipper Kobra Theme Preview 4](https://github.com/OrloDavid/Kustom-Kobra-Klipper/blob/main/.theme/Preview/Klipper_Kobra_Theme_03.png?raw=true)
